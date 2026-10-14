@@ -14,6 +14,6 @@ When comparing elevator service providers, consider their technical capabilities
 Karsar Elevators offers solutions for residential and commercial properties, helping customers explore suitable options for installation, maintenance, repairs, and modernization.
 ## Contact Karsar Elevators
 Looking for an Elevator Company in Fujairah? Contact Karsar Elevators to discuss your project requirements and request a quotation.
-* Website:[ https://karsarelevators.com/elevator-company-in-fujairah/](https://karsarelevators.com/elevator-company-in-fujairah/)
+* Website:[ https://karsarelevators.com](https://karsarelevators.com)
 * Phone: +971 55 946 0194
 * Email: karsarliftsescalators@gmail.com
